@@ -71,4 +71,4 @@ O arquivo de entrada padrão no código é:
 caminho_arquivo = "scanner_test_input_with_errors.txt"
 
 
-link do projeto: - **Link do colab: https://colab.research.google.com/drive/1m4b4UsH70BKLfROFFSm5ak-fNV_Yl-pz?usp=sharing**
+Link do projeto: - **Link do colab: https://colab.research.google.com/drive/1m4b4UsH70BKLfROFFSm5ak-fNV_Yl-pz?usp=sharing**
